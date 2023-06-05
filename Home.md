@@ -14,7 +14,7 @@ to your Figma design in your app, immediately!
 
 To use Automotive Design for Compose in an app, a developer specifies the
 Composables that they’d like to be defined by Figma, and a designer uses Figma
-to draw them. Most Figma features, including Auto Layout, Interactions,
+to draw them. Most Figma features, including Auto Layout, Interactions, typo
 Variants, and Blend Modes are fully supported. This repo includes the
 DesignCompose library, an interactive tutorial app (in reference-apps/Tutorial),
 and a sample customizable Media Center for Android Automotive OS (in
